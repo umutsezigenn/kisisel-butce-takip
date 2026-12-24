@@ -50,6 +50,10 @@ def get_summary() -> dict:
         "expenses_by_category": by_category,
     }
 
+@app.get("/")
+def index():
+    return render_template("index.html")
+
 
 @app.get("/health")
 def health():
